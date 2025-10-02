@@ -1,0 +1,33 @@
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/register
+        METHOD: POST
+        JSON: {"email": "spiridon2013@example.com", "password": "I^)p0sZzVI", "name": "kapiton_1970"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"spiridon2013@example.com","name":"kapiton_1970"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjljOWVkMjgwMDAxYjZiMjU1YSIsImlhdCI6MTc1OTQzNTY3NiwiZXhwIjoxNzU5NDM2ODc2fQ.VKrUlEl7dFiz_j8ff2lPn7Q5BScjVubWlX788IN7KIo","refreshToken":"c5f7d92931d8c7e3352cfd69d15a58792fd1d9baab7f3d0fcc6368451d0e4c10e6098ddd3228ed43"}'
+        JSON: {'success': True, 'user': {'email': 'spiridon2013@example.com', 'name': 'kapiton_1970'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjljOWVkMjgwMDAxYjZiMjU1YSIsImlhdCI6MTc1OTQzNTY3NiwiZXhwIjoxNzU5NDM2ODc2fQ.VKrUlEl7dFiz_j8ff2lPn7Q5BScjVubWlX788IN7KIo', 'refreshToken': 'c5f7d92931d8c7e3352cfd69d15a58792fd1d9baab7f3d0fcc6368451d0e4c10e6098ddd3228ed43'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/login
+        METHOD: POST
+        JSON: {"email": "spiridon2013@example.com", "password": "invalid777"}
+
+    RESPONSE:
+        STATUS_CODE: 401
+        CONTENT: b'{"success":false,"message":"email or password are incorrect"}'
+        JSON: {'success': False, 'message': 'email or password are incorrect'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjljOWVkMjgwMDAxYjZiMjU1YSIsImlhdCI6MTc1OTQzNTY3NiwiZXhwIjoxNzU5NDM2ODc2fQ.VKrUlEl7dFiz_j8ff2lPn7Q5BScjVubWlX788IN7KIo
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    

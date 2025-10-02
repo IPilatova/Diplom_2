@@ -1,0 +1,33 @@
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/register
+        METHOD: POST
+        JSON: {"email": "lukija12@example.net", "password": "^1Chw_kUYN", "name": "uvarovalarisa"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"lukija12@example.net","name":"uvarovalarisa"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjk1OWVkMjgwMDAxYjZiMjU1MSIsImlhdCI6MTc1OTQzNTY2OSwiZXhwIjoxNzU5NDM2ODY5fQ.DE3xabnYNjDeuT_y1fgMccTtPbIh0cTsdvVpjlRqrfE","refreshToken":"9b05a44d5071df16531e60620dd74d28b7b9fd459f0de0882b651f6248d2469a5a1a2b7ecd7e3778"}'
+        JSON: {'success': True, 'user': {'email': 'lukija12@example.net', 'name': 'uvarovalarisa'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjk1OWVkMjgwMDAxYjZiMjU1MSIsImlhdCI6MTc1OTQzNTY2OSwiZXhwIjoxNzU5NDM2ODY5fQ.DE3xabnYNjDeuT_y1fgMccTtPbIh0cTsdvVpjlRqrfE', 'refreshToken': '9b05a44d5071df16531e60620dd74d28b7b9fd459f0de0882b651f6248d2469a5a1a2b7ecd7e3778'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/login
+        METHOD: POST
+        JSON: {"email": "lukija12@example.net", "password": "^1Chw_kUYN"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjk1OWVkMjgwMDAxYjZiMjU1MSIsImlhdCI6MTc1OTQzNTY3MCwiZXhwIjoxNzU5NDM2ODcwfQ.YxMOSplNwtEMg5zdy5yL0Rx1dzHpNgHaeEvoC30BG3s","refreshToken":"c1c86925dd203068056f311238989be7fe80a5675cd709fa4f9d4b5ec3a97ada8c84141e9477c6bd","user":{"email":"lukija12@example.net","name":"uvarovalarisa"}}'
+        JSON: {'success': True, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjk1OWVkMjgwMDAxYjZiMjU1MSIsImlhdCI6MTc1OTQzNTY3MCwiZXhwIjoxNzU5NDM2ODcwfQ.YxMOSplNwtEMg5zdy5yL0Rx1dzHpNgHaeEvoC30BG3s', 'refreshToken': 'c1c86925dd203068056f311238989be7fe80a5675cd709fa4f9d4b5ec3a97ada8c84141e9477c6bd', 'user': {'email': 'lukija12@example.net', 'name': 'uvarovalarisa'}}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVkYjk1OWVkMjgwMDAxYjZiMjU1MSIsImlhdCI6MTc1OTQzNTY2OSwiZXhwIjoxNzU5NDM2ODY5fQ.DE3xabnYNjDeuT_y1fgMccTtPbIh0cTsdvVpjlRqrfE
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    
