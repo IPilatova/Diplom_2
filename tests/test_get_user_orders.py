@@ -34,7 +34,6 @@ class TestGetOrderUser:
 
     @allure.title('Проверка, что нельзя получить список заказов неавторизованным пользователем')
     def test_cannot_get_user_orders_unauthorized_user(self, get_user_orders_api):
-
         with allure.step(
                 f'Отправляем запрос GET /api/orders на получение списка заказов без токена'):
             r = get_user_orders_api.get_user_orders()

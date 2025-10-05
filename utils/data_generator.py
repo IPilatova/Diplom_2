@@ -3,6 +3,7 @@ from faker import Faker
 
 fake = Faker("ru_RU")
 
+
 def generate_user_payload():
     with allure.step(
             f'Сгенерим рандомные креды пользователя'):

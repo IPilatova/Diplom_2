@@ -1,0 +1,34 @@
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/register
+        METHOD: POST
+        JSON: {"email": "nikodim2004@example.org", "password": "+rW7^bOx_i", "name": "afanasi_76"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"nikodim2004@example.org","name":"afanasi_76"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTc4ODJkN2VkMDAxYzUyMWE4NSIsImlhdCI6MTc1OTY3ODg0MCwiZXhwIjoxNzU5NjgwMDQwfQ.109AqcHFlQGIyjcgXRRXR4S-csD_H8OttMtkhgjZinI","refreshToken":"82a5d5e2bbde1212086be44fb5ef6a5f9f382c89a17665d1a0b0658e2219c5a5d066ac1e6d9df0d5"}'
+        JSON: {'success': True, 'user': {'email': 'nikodim2004@example.org', 'name': 'afanasi_76'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTc4ODJkN2VkMDAxYzUyMWE4NSIsImlhdCI6MTc1OTY3ODg0MCwiZXhwIjoxNzU5NjgwMDQwfQ.109AqcHFlQGIyjcgXRRXR4S-csD_H8OttMtkhgjZinI', 'refreshToken': '82a5d5e2bbde1212086be44fb5ef6a5f9f382c89a17665d1a0b0658e2219c5a5d066ac1e6d9df0d5'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/user
+        METHOD: PATCH
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTc4ODJkN2VkMDAxYzUyMWE4NSIsImlhdCI6MTc1OTY3ODg0MCwiZXhwIjoxNzU5NjgwMDQwfQ.109AqcHFlQGIyjcgXRRXR4S-csD_H8OttMtkhgjZinI
+    JSON: {"name": "shirjaevsamson"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"nikodim2004@example.org","name":"shirjaevsamson"}}'
+        JSON: {'success': True, 'user': {'email': 'nikodim2004@example.org', 'name': 'shirjaevsamson'}}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTc4ODJkN2VkMDAxYzUyMWE4NSIsImlhdCI6MTc1OTY3ODg0MCwiZXhwIjoxNzU5NjgwMDQwfQ.109AqcHFlQGIyjcgXRRXR4S-csD_H8OttMtkhgjZinI
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    
