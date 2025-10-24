@@ -1,0 +1,33 @@
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/register
+        METHOD: POST
+        JSON: {"email": "ysuhanov@example.net", "password": "&B@SvQf#j7", "name": "gedeon_62"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"ysuhanov@example.net","name":"gedeon_62"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTZmODJkN2VkMDAxYzUyMWE3OCIsImlhdCI6MTc1OTY3ODgzMSwiZXhwIjoxNzU5NjgwMDMxfQ.t7vOjjzPOn3cPAj74twV0HwY17CHynXqKh88PtpmLQE","refreshToken":"a600d828742d35af0de883e984e733961a4042ca5dd3d53fea2bb4a4142ee598fcee29887e307ce1"}'
+        JSON: {'success': True, 'user': {'email': 'ysuhanov@example.net', 'name': 'gedeon_62'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTZmODJkN2VkMDAxYzUyMWE3OCIsImlhdCI6MTc1OTY3ODgzMSwiZXhwIjoxNzU5NjgwMDMxfQ.t7vOjjzPOn3cPAj74twV0HwY17CHynXqKh88PtpmLQE', 'refreshToken': 'a600d828742d35af0de883e984e733961a4042ca5dd3d53fea2bb4a4142ee598fcee29887e307ce1'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/login
+        METHOD: POST
+        JSON: {"email": "ysuhanov@example.net", "password": "&B@SvQf#j7"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTZmODJkN2VkMDAxYzUyMWE3OCIsImlhdCI6MTc1OTY3ODgzMSwiZXhwIjoxNzU5NjgwMDMxfQ.t7vOjjzPOn3cPAj74twV0HwY17CHynXqKh88PtpmLQE","refreshToken":"8cb54d07635d71c70a3e7f4befc98ef0e94f3c8b63bfc5cb2769e0527841828a33681c946490f5f8","user":{"email":"ysuhanov@example.net","name":"gedeon_62"}}'
+        JSON: {'success': True, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTZmODJkN2VkMDAxYzUyMWE3OCIsImlhdCI6MTc1OTY3ODgzMSwiZXhwIjoxNzU5NjgwMDMxfQ.t7vOjjzPOn3cPAj74twV0HwY17CHynXqKh88PtpmLQE', 'refreshToken': '8cb54d07635d71c70a3e7f4befc98ef0e94f3c8b63bfc5cb2769e0527841828a33681c946490f5f8', 'user': {'email': 'ysuhanov@example.net', 'name': 'gedeon_62'}}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZTI5MTZmODJkN2VkMDAxYzUyMWE3OCIsImlhdCI6MTc1OTY3ODgzMSwiZXhwIjoxNzU5NjgwMDMxfQ.t7vOjjzPOn3cPAj74twV0HwY17CHynXqKh88PtpmLQE
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    

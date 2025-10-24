@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://stellarburgers.nomoreparties.site/api/auth/register
+        METHOD: POST
+        JSON: {"email": "zbikova@example.com", "password": "J_JdMe76#0"}
+
+    RESPONSE:
+        STATUS_CODE: 403
+        CONTENT: b'{"success":false,"message":"Email, password and name are required fields"}'
+        JSON: {'success': False, 'message': 'Email, password and name are required fields'}
+    
